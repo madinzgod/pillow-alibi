@@ -3,8 +3,8 @@ import os
 # The Pillow's Alibi: one funny line, spoken by the pillow
 # defending itself for making its owner late.
 text = (
-    "Self-defense, Your Honor: he punches me into shape every night "
-    "and calls it fluffing, so I hid his head until the assault was over."
+    "Self-defense, Your Honor: he beats me into shape nightly, calls it "
+    "fluffing, drools on the evidence — so I hid his head till my attacker overslept."
 )
 
 assert 1 <= len(text) <= 160, len(text)
